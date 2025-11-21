@@ -1,4 +1,4 @@
-package main.java.com.purplesky.order.repository;
+package com.purplesky.order.repository;
 
 import com.purplesky.order.model.Order;
 import org.springframework.data.jpa.repository.JpaRepository;

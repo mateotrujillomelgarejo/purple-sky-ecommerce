@@ -1,4 +1,4 @@
-package main.java.com.purplesky.order.service;
+package com.purplesky.order.service;
 
 import com.purplesky.order.model.Order;
 import com.purplesky.order.repository.OrderRepository;

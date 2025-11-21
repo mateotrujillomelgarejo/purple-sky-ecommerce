@@ -1,4 +1,4 @@
-package main.java.com.purplesky.payment.repository;
+package com.purplesky.payment.repository;
 
 import com.purplesky.payment.model.Payment;
 import org.springframework.data.jpa.repository.JpaRepository;

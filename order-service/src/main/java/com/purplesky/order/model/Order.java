@@ -1,6 +1,8 @@
-package main.java.com.purplesky.order.model;
+package com.purplesky.order.model;
 
 import jakarta.persistence.*;
+import jakarta.validation.constraints.*;
+
 import java.util.Date;
 import java.util.List;
 

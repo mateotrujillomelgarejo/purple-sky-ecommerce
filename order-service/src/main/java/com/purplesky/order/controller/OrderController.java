@@ -1,7 +1,10 @@
-package main.java.com.purplesky.order.controller;
+package com.purplesky.order.controller;
 
 import com.purplesky.order.model.Order;
 import com.purplesky.order.service.OrderService;
+
+import jakarta.validation.Valid;
+
 import org.springframework.web.bind.annotation.*;
 import java.util.Date;
 import java.util.List;
