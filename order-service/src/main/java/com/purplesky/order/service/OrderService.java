@@ -1,0 +1,17 @@
+package main.java.com.purplesky.order.service;
+
+import com.purplesky.order.model.Order;
+import com.purplesky.order.repository.OrderRepository;
+import org.springframework.stereotype.Service;
+import java.util.List;
+
+@Service
+public class OrderService {
+    private final OrderRepository repo;
+    public OrderService(OrderRepository repo) { this.repo = repo; }
+    public List<Order> getAllOrders() { return repo.findAll(); }
+    public Order getOrder(Long id) { return repo.findById(id).orElse(null); }
+    public List<Order> findByGuestEmail(String email) { return repo.findByGuestEmail(email); }
+    public Order saveOrder(Order order) { return repo.save(order); }
+    public void deleteOrder(Long id) { repo.deleteById(id); }
+}
