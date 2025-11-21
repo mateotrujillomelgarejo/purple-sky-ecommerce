@@ -13,7 +13,7 @@ public class OrderController {
     public OrderController(OrderService service){ this.service = service; }
 
     @PostMapping("/guest")
-    public Order createGuestOrder(@RequestBody Order order) {
+    public Order createGuestOrder(@Valid @RequestBody Order order) {
         order.setOrderDate(new Date());
         order.setStatus("PENDIENTE");
         return service.saveOrder(order);

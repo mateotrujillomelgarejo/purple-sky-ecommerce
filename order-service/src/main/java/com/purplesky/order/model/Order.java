@@ -8,16 +8,29 @@ import java.util.List;
 public class Order {
     @Id @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
+
+    @NotBlank
     private String guestName;
+
+    @NotBlank @Email
     private String guestEmail;
+
+    @NotBlank
     private String guestAddress;
+
+    @NotBlank
     private String guestPhone;
 
+    @NotBlank
     private Date orderDate;
+
+    @NotBlank
     private Double total;
+
+    @NotBlank
     private String status;
 
-    @ElementCollection
+    @ElementCollection @NotBlank
     private List<Long> productIds;
 
     public Long getId() {

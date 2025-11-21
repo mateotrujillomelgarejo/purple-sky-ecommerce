@@ -7,12 +7,26 @@ import java.util.Date;
 public class Payment {
     @Id @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
+
+    @NotBlank
     private Long orderId;
+
+    @NotBlank
     private Double amount;
+
+    @NotBlank
     private String guestName;
+
+    @Email @NotBlank
     private String guestEmail;
+
+    @NotBlank
     private String method;
+
+    @NotBlank
     private String status;
+
+    @NotBlank
     private Date paidAt;
 
     public Long getId() {

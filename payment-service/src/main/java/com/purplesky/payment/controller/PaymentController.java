@@ -14,7 +14,7 @@ public class PaymentController {
     public PaymentController(PaymentService service){ this.service = service;}
 
     @PostMapping("/guest")
-    public Payment createGuestPayment(@RequestBody Payment payment){
+    public Payment createGuestPayment(@Valid @RequestBody Payment payment){
         payment.setPaidAt(new Date());
         payment.setStatus("COMPLETADO");
         return service.savePayment(payment);
